@@ -1,0 +1,16 @@
+{
+  "name": "Vem har nöten? — håll koll när stockarna byter plats",
+  "short_name": "Vem har nöten?",
+  "description": "Kotten gömmer en nöt under en stock och byter plats på stockarna. Barnet pekar var nöten är. För barn 4–7 år.",
+  "lang": "sv",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef7e2",
+  "theme_color": "#8fd06e",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
